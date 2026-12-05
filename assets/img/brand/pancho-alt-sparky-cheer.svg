@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Pancho, the PMT Landscaping squirrel">
+  <!-- tail: tall S-curve on the left -->
+  <path d="M70 176c-40 0-58-30-50-62 6-24 26-30 24-52-1-16-16-20-20-10-6-18 14-32 34-24 24 10 24 40 14 62-10 22-4 48 18 60z" fill="#7C3A1C"/>
+  <path d="M64 166c-28-4-38-26-32-48 5-18 20-26 18-46-1-8-6-12-10-12 14-2 24 12 22 30-2 22-14 40-6 58z" fill="#D9844A"/>
+  <!-- body -->
+  <ellipse cx="100" cy="150" rx="32" ry="38" fill="#A9502A"/>
+  <ellipse cx="100" cy="156" rx="20" ry="26" fill="#F6D2A8"/>
+  <ellipse cx="84" cy="188" rx="15" ry="7" fill="#7C3A1C"/>
+  <ellipse cx="116" cy="188" rx="15" ry="7" fill="#7C3A1C"/>
+  <!-- both arms up, cheering, one waving a leaf -->
+  <path d="M74 134c-12-8-20-22-20-38" fill="none" stroke="#8E4222" stroke-width="12" stroke-linecap="round"/>
+  <path d="M126 134c12-8 20-22 20-38" fill="none" stroke="#8E4222" stroke-width="12" stroke-linecap="round"/>
+  <circle cx="54" cy="94" r="8" fill="#8E4222"/>
+  <circle cx="146" cy="94" r="8" fill="#8E4222"/>
+  <path d="M150 90c4-20 20-30 34-28-2 16-14 30-34 28z" fill="#4C9A3E"/>
+  <path d="M152 88c8-8 18-16 28-22" fill="none" stroke="#2F6B27" stroke-width="2" stroke-linecap="round"/>
+  <!-- ears with long tufts -->
+  <path d="M66 44c-4-18 2-32 12-34 6 8 10 20 8 32z" fill="#A9502A"/>
+  <path d="M70 18c-2-8 0-14 4-16 2 6 4 12 2 18z" fill="#4A2010"/>
+  <path d="M134 44c4-18-2-32-12-34-6 8-10 20-8 32z" fill="#A9502A"/>
+  <path d="M130 18c2-8 0-14-4-16-2 6-4 12-2 18z" fill="#4A2010"/>
+  <!-- head -->
+  <circle cx="100" cy="74" r="42" fill="#A9502A"/>
+  <path d="M64 86c6 20 20 30 36 30s30-10 36-30c-6-12-20-18-36-18s-30 6-36 18z" fill="#F6D2A8"/>
+  <!-- brows -->
+  <path d="M72 52c6-4 14-4 20 0" fill="none" stroke="#4A2010" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M108 52c6-4 14-4 20 0" fill="none" stroke="#4A2010" stroke-width="3.5" stroke-linecap="round"/>
+  <!-- almond eyes, green irises -->
+  <path d="M70 68c6-9 20-9 24 0-4 9-18 9-24 0z" fill="#fff"/>
+  <path d="M106 68c4-9 18-9 24 0-6 9-20 9-24 0z" fill="#fff"/>
+  <circle cx="83" cy="68" r="5.5" fill="#3E8A4A"/>
+  <circle cx="117" cy="68" r="5.5" fill="#3E8A4A"/>
+  <circle cx="83" cy="68" r="2.6" fill="#1B1B1B"/>
+  <circle cx="117" cy="68" r="2.6" fill="#1B1B1B"/>
+  <circle cx="85" cy="66" r="1.4" fill="#fff"/>
+  <circle cx="119" cy="66" r="1.4" fill="#fff"/>
+  <!-- freckles -->
+  <g fill="#C97B4E"><circle cx="72" cy="86" r="1.8"/><circle cx="78" cy="90" r="1.8"/><circle cx="70" cy="92" r="1.8"/><circle cx="128" cy="86" r="1.8"/><circle cx="122" cy="90" r="1.8"/><circle cx="130" cy="92" r="1.8"/></g>
+  <!-- nose and big grin with buck teeth -->
+  <ellipse cx="100" cy="84" rx="7" ry="5" fill="#3A1A0C"/>
+  <path d="M84 94c8 12 24 12 32 0z" fill="#7A2E1A"/>
+  <rect x="94" y="94" width="12" height="7" rx="1.5" fill="#fff"/>
+  <path d="M100 94v7" stroke="#7A2E1A" stroke-width="1.2"/>
+</svg>
