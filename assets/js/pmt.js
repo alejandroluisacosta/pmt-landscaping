@@ -1,4 +1,4 @@
-// PMT Landscaping – menu, gallery filter, review carousel. No dependencies.
+// PMT Landscaping – menu, gallery filter, carousels (reviews, photos). No dependencies.
 document.addEventListener('DOMContentLoaded', function () {
   var t = document.querySelector('.pmt-nav-toggle'), n = document.querySelector('.pmt-nav');
   if (t && n) {
@@ -21,7 +21,10 @@ document.addEventListener('DOMContentLoaded', function () {
     });
   });
   document.querySelectorAll('.carousel').forEach(function (c) {
-    var tr = c.querySelector('.track'), step = function () { var r = tr.querySelector('.review'); return r ? r.offsetWidth + 24 : 300; };
+    var tr = c.querySelector('.track'), step = function () {
+      var r = tr.firstElementChild;
+      return r ? r.offsetWidth + (parseFloat(getComputedStyle(tr).columnGap) || 0) : 300;
+    };
     c.querySelector('.prev').addEventListener('click', function () { tr.scrollBy({ left: -step(), behavior: 'smooth' }); });
     c.querySelector('.next').addEventListener('click', function () { tr.scrollBy({ left: step(), behavior: 'smooth' }); });
   });

@@ -26,7 +26,7 @@ section.soft{background:var(--soft)}
 .topbar a:hover{text-decoration:underline}
 .site-header{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid var(--soft);padding:12px 48px;display:flex;align-items:center;justify-content:space-between;gap:16px}
 .brand{display:flex;align-items:center;gap:12px;font-family:Lora,Georgia,serif;font-weight:700;font-size:26px;color:var(--green);letter-spacing:.5px}
-.brand img{width:48px;height:48px}
+.brand img{width:43px;height:43px}
 .brand span span,.hero-mark span span{color:var(--gold)}
 .pmt-nav{display:flex;gap:32px;font-size:15px;font-weight:600}
 .pmt-nav a{padding:6px 0;border-bottom:3px solid transparent}
@@ -41,14 +41,17 @@ section.soft{background:var(--soft)}
 .hero:before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(23,50,31,.93) 0%,rgba(23,50,31,.67) 45%,rgba(23,50,31,0) 80%)}
 .hero .wrap{position:relative;z-index:2;width:100%}
 .hero-copy{max-width:860px;display:flex;flex-direction:column;gap:20px}
-.hero-mark{display:flex;align-items:center;gap:14px;font-family:Lora,Georgia,serif;font-weight:700;font-size:26px;color:#fff}
-.hero-mark img{width:72px;height:72px;filter:drop-shadow(0 2px 8px rgba(0,0,0,.35))}
+.hero-mark{display:flex;align-items:center;gap:12px;font-family:Lora,Georgia,serif;font-weight:700;font-size:26px;color:#fff}
+.hero-mark img{width:54px;height:54px;filter:drop-shadow(0 2px 8px rgba(0,0,0,.35))}
 .hero-mark span span{color:var(--gold-lt)}
 .hero h1{color:#fff;font-size:clamp(34px,4.4vw,46px);line-height:1.1}
 .hero p{font-size:18px;color:#F0F0EA;max-width:640px}
 .actions{display:flex;gap:14px;flex-wrap:wrap}
-.pancho-hero{position:absolute;right:5%;bottom:-4px;z-index:3;width:150px;filter:drop-shadow(0 6px 10px rgba(0,0,0,.3))}
-.pancho-hero .bubble{position:absolute;right:120px;top:-10px;background:#fff;color:var(--green);font-size:13px;font-weight:700;padding:8px 12px;border-radius:12px 12px 2px 12px;white-space:nowrap;box-shadow:0 4px 12px rgba(0,0,0,.2)}
+.pancho-hero{position:absolute;right:5%;bottom:-4px;z-index:3;width:120px;filter:drop-shadow(0 6px 10px rgba(0,0,0,.3))}
+/* Bubble shows only while Pancho is hovered; the same transition plays in reverse on leave */
+.pancho-hero .bubble{position:absolute;right:96px;top:-8px;background:#fff;color:var(--green);font-size:13px;font-weight:700;padding:8px 12px;border-radius:12px 12px 2px 12px;white-space:nowrap;box-shadow:0 4px 12px rgba(0,0,0,.2);pointer-events:none;opacity:0;transform:translateY(6px);transition:opacity .2s ease-in-out,transform .2s ease-in-out}
+.pancho-hero:hover .bubble{opacity:1;transform:translateY(0)}
+@media(prefers-reduced-motion:reduce){.pancho-hero .bubble{transform:none}}
 
 /* credentials strip */
 .creds{background:var(--soft);padding:22px 48px;display:flex;justify-content:space-around;flex-wrap:wrap;gap:12px 28px;font-weight:700;color:var(--green);font-size:15px}
@@ -74,8 +77,9 @@ section.soft{background:var(--soft)}
 .split .text{display:flex;flex-direction:column;gap:16px}
 .split .text p:not(.eyebrow){font-size:17px;line-height:1.6}
 .split .photo{height:440px;border-radius:8px;width:100%;object-fit:cover}
-.split .pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
-.split .pair img{height:300px;width:100%;object-fit:cover;border-radius:8px}
+.shots{display:flex;flex-direction:column;gap:16px}
+.shots .track{gap:16px;padding:0;margin:0}
+.shots .track img{flex:0 0 calc((100% - 16px)/2);min-width:0;height:300px;object-fit:cover;border-radius:8px;scroll-snap-align:start}
 .split .soil{height:360px;width:100%;object-fit:contain;border-radius:8px;background:var(--soft)}
 .list{display:flex;flex-direction:column;gap:8px}
 .list h2{margin-bottom:12px}
@@ -158,7 +162,7 @@ section.contact{background:var(--green)}
  section{padding:52px 20px}
  .topbar,.site-header,.creds,.site-footer{padding-left:20px;padding-right:20px}
  .topbar{justify-content:center;text-align:center}
- .brand{font-size:21px}.brand img{width:40px;height:40px}
+ .brand{font-size:21px}.brand img{width:36px;height:36px}
  .pmt-nav-toggle{display:block;margin-left:auto}
  .site-header>.btn{display:none}
  .pmt-nav{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;flex-direction:column;gap:6px;padding:12px 20px 18px;border-bottom:1px solid var(--soft)}
@@ -166,14 +170,14 @@ section.contact{background:var(--green)}
  .pmt-nav a{padding:10px 0}
  .hero{padding:48px 20px 120px;min-height:560px}
  .hero:before{background:linear-gradient(180deg,rgba(23,50,31,.85) 0%,rgba(23,50,31,.55) 70%,rgba(23,50,31,.25) 100%)}
- .hero-mark{font-size:21px}.hero-mark img{width:56px;height:56px}
- .pancho-hero{width:100px;right:16px}
- .pancho-hero .bubble{display:none}
+ .hero-mark{font-size:21px}.hero-mark img{width:42px;height:42px}
+ .pancho-hero{width:80px;right:16px}
+ .pancho-hero .bubble{right:64px}
  .creds{justify-content:flex-start;display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
  .grid,.gallery,.contact-grid{grid-template-columns:minmax(0,1fr)}
  .split>*{flex-basis:100%}
  .split .photo{height:300px}
- .split .pair img{height:200px}
+ .shots .track img{height:240px;flex-basis:85%}
  .review{flex-basis:88%}
 }
 @media(max-width:520px){
