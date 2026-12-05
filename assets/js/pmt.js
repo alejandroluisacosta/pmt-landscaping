@@ -25,7 +25,25 @@ document.addEventListener('DOMContentLoaded', function () {
       var r = tr.firstElementChild;
       return r ? r.offsetWidth + (parseFloat(getComputedStyle(tr).columnGap) || 0) : 300;
     };
-    c.querySelector('.prev').addEventListener('click', function () { tr.scrollBy({ left: -step(), behavior: 'smooth' }); });
-    c.querySelector('.next').addEventListener('click', function () { tr.scrollBy({ left: step(), behavior: 'smooth' }); });
+    // data-loop carousels wrap around: at either end, move the slide from the far end over
+    // and correct scrollLeft instantly, so the smooth scroll always has somewhere to go.
+    // Snapping is paused during the move, or the browser re-snaps and the correction doubles.
+    var loop = c.hasAttribute('data-loop');
+    var wrap = function (move, delta) {
+      tr.style.scrollSnapType = 'none';
+      move();
+      tr.scrollLeft += delta;
+      tr.style.scrollSnapType = '';
+    };
+    c.querySelector('.prev').addEventListener('click', function () {
+      var s = step();
+      if (loop && tr.scrollLeft <= 2) wrap(function () { tr.prepend(tr.lastElementChild); }, s);
+      tr.scrollBy({ left: -s, behavior: 'smooth' });
+    });
+    c.querySelector('.next').addEventListener('click', function () {
+      var s = step();
+      if (loop && tr.scrollLeft + tr.clientWidth >= tr.scrollWidth - 2) wrap(function () { tr.append(tr.firstElementChild); }, -s);
+      tr.scrollBy({ left: s, behavior: 'smooth' });
+    });
   });
 });
