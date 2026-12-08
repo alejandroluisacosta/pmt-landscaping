@@ -17,6 +17,12 @@
   <!-- head -->
   <ellipse cx="88" cy="82" rx="50" ry="45" fill="#E07B30"/>
   <path d="M50 96c4 20 20 30 38 30s34-10 38-30c-8-8-22-10-38-10s-30 2-38 10z" fill="#FBE3C2"/>
+  <!-- PMT cap -->
+  <path d="M48 52c0-24 18-36 40-36s40 12 40 36z" fill="#17321F"/>
+  <path d="M42 52h60c6 0 8 8 0 9H42c-6-1-6-9 0-9z" fill="#17321F"/>
+  <path d="M34 53c4-4 10-5 16-4l2 9c-7 1-14 0-18-5z" fill="#0F2216"/>
+  <circle cx="88" cy="16" r="4" fill="#7D5D10"/>
+  <text x="88" y="44" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="16" fill="#D6B25E">PMT</text>
   <!-- eyes -->
   <ellipse cx="68" cy="78" rx="10" ry="12" fill="#2A1A12"/>
   <ellipse cx="108" cy="78" rx="10" ry="12" fill="#2A1A12"/>
@@ -30,12 +36,10 @@
   <!-- nose + smile -->
   <ellipse cx="88" cy="94" rx="6" ry="4.5" fill="#5A2E18"/>
   <path d="M80 102c3 4 5 5 8 5s5-1 8-5" fill="none" stroke="#5A2E18" stroke-width="3" stroke-linecap="round"/>
-  <!-- acorn -->
-  <ellipse cx="88" cy="148" rx="13" ry="15" fill="#B9772E"/>
-  <ellipse cx="84" cy="146" rx="4" ry="6" fill="#D49A52"/>
-  <path d="M72 136c0-9 7-14 16-14s16 5 16 14c0 3-3 4-6 4H78c-3 0-6-1-6-4z" fill="#6B4022"/>
-  <path d="M88 122c0-5 2-8 5-10" fill="none" stroke="#6B4022" stroke-width="3" stroke-linecap="round"/>
-  <!-- paws -->
-  <ellipse cx="72" cy="148" rx="9" ry="8" fill="#C2571F"/>
-  <ellipse cx="104" cy="148" rx="9" ry="8" fill="#C2571F"/>
+  <!-- paw resting on belly -->
+  <ellipse cx="104" cy="150" rx="9" ry="8" fill="#C2571F"/>
+  <!-- waving arm -->
+  <path d="M64 140c-10-6-18-18-20-32" fill="none" stroke="#E07B30" stroke-width="16" stroke-linecap="round"/>
+  <ellipse cx="43" cy="102" rx="10" ry="11" fill="#C2571F"/>
+  <path d="M30 92c-4 3-6 7-6 12M26 84c-6 4-9 10-9 18" fill="none" stroke="#7D5D10" stroke-width="3" stroke-linecap="round" opacity=".7"/>
 </svg>

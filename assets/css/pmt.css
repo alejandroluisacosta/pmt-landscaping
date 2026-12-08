@@ -57,6 +57,17 @@ section.soft{background:var(--soft)}
 .creds{background:var(--soft);padding:22px 48px;display:flex;justify-content:space-around;flex-wrap:wrap;gap:12px 28px;font-weight:700;color:var(--green);font-size:15px}
 .creds span{display:flex;align-items:center;gap:8px}
 .creds svg{width:22px;height:22px;flex:none;stroke:var(--gold);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+/* licensed & insured certificate */
+.insured{background:var(--bg);padding:64px 48px}
+.insured .cert{max-width:980px;margin:0 auto;background:#fff;border:1px solid #CDB878;outline:1px solid #CDB878;outline-offset:6px;border-radius:2px;padding:44px 40px;display:flex;flex-direction:column;align-items:center;gap:14px;text-align:center}
+.insured .badge svg{width:44px;height:44px;stroke:var(--gold);fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.insured h2{font-size:clamp(28px,3.2vw,38px)}
+.insured .rule{width:64px;height:2px;background:var(--gold)}
+.insured ul{list-style:none;margin:10px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));width:100%}
+.insured li{display:flex;flex-direction:column;gap:4px;padding:6px 12px}
+.insured li+li{border-left:1px solid var(--soft)}
+.insured li b{font:700 28px/1.1 Lora,Georgia,serif;color:var(--green)}
+.insured li span{font-size:13px;letter-spacing:1.2px;text-transform:uppercase;color:var(--mut);font-weight:600}
 
 /* cards */
 .grid{display:grid;gap:24px;grid-template-columns:repeat(3,minmax(0,1fr))}
@@ -159,6 +170,10 @@ section.contact{background:var(--green)}
  .review{flex-basis:calc((100% - 24px)/2)}
 }
 @media(max-width:860px){
+ .insured{padding:44px 20px}
+ .insured .cert{padding:32px 18px}
+ .insured ul{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:18px}
+ .insured li:nth-child(3){border-left:0}
  section{padding:52px 20px}
  .topbar,.site-header,.creds,.site-footer{padding-left:20px;padding-right:20px}
  .topbar{justify-content:center;text-align:center}
